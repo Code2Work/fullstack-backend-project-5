@@ -1,0 +1,10 @@
+*.class
+*.jar
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+out/
+bin/
+lib/junit-platform-console-standalone-*.jar
